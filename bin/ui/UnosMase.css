@@ -1,0 +1,9 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+#anchorPane {
+ 	-fx-background-color: linear-gradient(to left, #c5dcde, #51adb5);	
+}
+
+#btnSacuvaj{
+	 -fx-background-color: #66ba78;	
+}
