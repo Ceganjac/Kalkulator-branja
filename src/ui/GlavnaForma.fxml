@@ -6,13 +6,14 @@
 <?import javafx.scene.control.RadioButton?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.ColumnConstraints?>
 <?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.RowConstraints?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane fx:id="anchorPane" minWidth="700.0" prefHeight="467.0" prefWidth="780.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.Controller">
+<AnchorPane fx:id="anchorPane" minWidth="700.0" prefHeight="595.0" prefWidth="780.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.Controller">
    <children>
       <GridPane hgap="10.0" layoutY="180.0" minWidth="677.0" prefHeight="200.0" prefWidth="680.0" vgap="10.0" AnchorPane.bottomAnchor="128.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0" AnchorPane.topAnchor="160.0">
          <columnConstraints>
@@ -31,15 +32,15 @@
             <RowConstraints maxHeight="50.0" minHeight="30.0" prefHeight="30.0" />
          </rowConstraints>
          <children>
-            <Label minWidth="100.0" text="Улаз:" textFill="WHITE" GridPane.columnIndex="0" />
+            <Label minWidth="100.0" text="Улаз:" GridPane.columnIndex="0" />
             <TextField fx:id="txtUlaz" GridPane.columnIndex="1" />
 
-            <Label minWidth="100.0" text="Бруто:" textFill="WHITE" GridPane.rowIndex="1" />
+            <Label minWidth="100.0" text="Бруто:" GridPane.rowIndex="1" />
             <TextField fx:id="txtBruto" GridPane.columnIndex="1" GridPane.rowIndex="1" />
 
-            <Label minWidth="100.0" text="Маса гајбице:" textFill="WHITE" GridPane.rowIndex="3" />
+            <Label minWidth="100.0" text="Маса гајбице:" GridPane.rowIndex="3" />
 
-            <Label minWidth="100.0" text="Цена:" textFill="WHITE" GridPane.rowIndex="2" />
+            <Label minWidth="100.0" text="Цена:" GridPane.rowIndex="2" />
             <TextField fx:id="txtCena" GridPane.columnIndex="1" GridPane.rowIndex="2" />
 
             <Label minWidth="100.0" text="Тара:" GridPane.columnIndex="3" />
@@ -51,20 +52,22 @@
             <Label minWidth="100.0" text="Износ:" GridPane.columnIndex="3" GridPane.rowIndex="2" />
             <TextField fx:id="txtIznos" GridPane.columnIndex="4" GridPane.rowIndex="2" />
 
-            <Button fx:id="btnIzracunaj" maxWidth="Infinity" mnemonicParsing="false" onAction="#obradaIzracunaj" text="Израчунај" GridPane.columnIndex="3" GridPane.columnSpan="2" GridPane.hgrow="ALWAYS" GridPane.rowIndex="4" />
-            <RadioButton fx:id="rbtn2" mnemonicParsing="false" text="0,5" textFill="WHITE" GridPane.rowIndex="5">
+            <Button fx:id="btnIzracunaj" maxWidth="Infinity" mnemonicParsing="false" onAction="#obradaIzracunaj" prefHeight="25.0" prefWidth="179.0" text="Израчунај" GridPane.columnIndex="3" GridPane.columnSpan="2" GridPane.hgrow="ALWAYS" GridPane.rowIndex="4" />
+            <RadioButton fx:id="rbtn2" mnemonicParsing="false" onAction="#obradaPromenaMase" text="0,5" GridPane.rowIndex="5">
                <toggleGroup>
                   <ToggleGroup fx:id="grupaRadio" />
                </toggleGroup></RadioButton>
-            <RadioButton fx:id="rbtn1" mnemonicParsing="false" text="0,4" textFill="WHITE" toggleGroup="$grupaRadio" GridPane.rowIndex="4" />
-            <Button fx:id="btnUnesiMasu" mnemonicParsing="false" onAction="#obradaUnesiMasu" prefHeight="25.0" prefWidth="206.0" text="Унеси масу гајбице" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <RadioButton fx:id="rbtn1" mnemonicParsing="false" onAction="#obradaPromenaMase" text="0,4" toggleGroup="$grupaRadio" GridPane.rowIndex="4" />
+            <TextField fx:id="txtMasa" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <RadioButton fx:id="rbtn3" mnemonicParsing="false" onAction="#obradaPromenaMase" text="унеси масу" toggleGroup="$grupaRadio" GridPane.columnIndex="1" GridPane.rowIndex="4" />
          </children>
       </GridPane>
       <Label alignment="CENTER" layoutX="50.0" layoutY="46.0" prefHeight="20.0" prefWidth="680.0" text="ВИЛАМЕТ калкулатор" textAlignment="CENTER">
          <font>
-            <Font size="17.0" />
+            <Font size="20.0" />
          </font>
       </Label>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="290.0" layoutY="401.0" pickOnBounds="true" preserveRatio="true" />
    </children>
    <padding>
       <Insets bottom="20.0" top="20.0" />
